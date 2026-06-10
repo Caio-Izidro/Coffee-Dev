@@ -27,14 +27,13 @@ header{
 
 .logo-caf{
     width: 150px;
-    margin: 3px;
 }
 
 nav{
     display: flex;
     flex-direction: row;
     align-items: center;
-    gap: 3vh;
+    gap: 1vh;
 }
 
 .nav-li{
@@ -55,7 +54,8 @@ li{
 }
 
 .pesquisa{
-    width: 28vh;
+    width: 220px;
+    max-width: 100%;
     height: 35px;
     border-radius: 20px;
     border: none;
@@ -262,17 +262,19 @@ i{
     flex-direction: row;
     justify-content: space-evenly;
     background-color: rgb(248, 233, 193);
-    padding: 50px;
+    padding: 32px;
+    align-items:center ;
 }
 
 .texto-espaco{
-    width: 500px;
+    width: 100%;
+    max-width: 500px;
 
 }
 
 .espaco-present{
     font-family: sans-serif;
-    font-size: 35px;
+    font-size: clamp(1.6rem, 5vw, 4rem);; 
     margin-bottom: 17px;
 }
 
@@ -284,10 +286,12 @@ i{
 }
 
 .img-espaco{
-    width: 300px;
+    width: 100%;
+    max-width: 300px;
     height: 300px;
     object-fit: cover;
     border-radius: 20px;
+    size: clamp(1rem, 5vw, 4rem);
 }
 
 .reservar{
@@ -311,8 +315,8 @@ i{
 
 .menu-title{
     font-family: sans-serif;
-    font-size: 35px;
-    margin: 50px 92px;
+    font-size: clamp(1.6rem, 5vw, 1.2rem);;
+    margin: 30px 7.2%;
     width: 85%;
 }
 
@@ -382,6 +386,10 @@ footer{
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
+u{
+    text-decoration-color: orange;
+}
+
 @media (max-width: 768px){
     .main-main{
         flex-direction: column;
@@ -404,6 +412,7 @@ footer{
         flex-direction:column;
         text-align:center;
         gap:30px;
+        align-items: center;
     }
     nav{
         display:none;
@@ -411,5 +420,18 @@ footer{
     .graos{
         display:none;
     }
+    .pesquisa{
+        width: 150px;
+    }
+    .buttons{
+        align-items: center;
+        justify-content: center;
+    }
+    .espaco-present{
+        text-align: center;
+    }
+    .menu-title{
+        text-align: center;
 
+    }
 }
